@@ -62,3 +62,4 @@ Build one small offline pack set for the two or three vendors you actually see, 
 Windows, Intel, AMD, Realtek and other product names mentioned are trademarks of their respective owners. Driverpack Network is an independent tool and is not affiliated with or endorsed by those vendors. Pack contents and supported devices change between releases.
 
 <!-- m:523d2a633a -->
+
